@@ -33,7 +33,7 @@ generate sample data in the joinmastodon-api app:
 `RAILS_ENV=development bundle exec rake dev:populate_sample_data`
 
 run server:
-RAILS_ENV=development ADMIN_NAME=admin ADMIN_PASSWORD=password rails s
+`RAILS_ENV=development ADMIN_NAME=admin ADMIN_PASSWORD=password rails s`
 
 test endpoint:
 GET `localhost:3000/v2/default-servers-test`
